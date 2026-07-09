@@ -34,7 +34,7 @@ namespace Exporter
                 IsGpuEnabled = true,
                 IsMemoryEnabled = false,
                 IsMotherboardEnabled = true,
-                IsControllerEnabled = false,
+                IsControllerEnabled = true,
                 IsNetworkEnabled = false,
                 IsStorageEnabled = false
             };
@@ -80,7 +80,7 @@ namespace Exporter
                 IsGpuEnabled = true,
                 IsMemoryEnabled = false,
                 IsMotherboardEnabled = false,
-                IsControllerEnabled = false,
+                IsControllerEnabled = true,
                 IsNetworkEnabled = false,
                 IsStorageEnabled = false
             };
